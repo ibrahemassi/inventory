@@ -44,6 +44,7 @@ function ProtectedRoute({ children, adminOnly = false }: { children: React.React
   return <>{children}</>;
 }
 
+// GitHub Pages Deployment Fix
 function App() {
   return (
     <AuthProvider>
